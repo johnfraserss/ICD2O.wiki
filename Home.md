@@ -1,7 +1,3 @@
---------
-# NOT POSTED TO ICD2O WIKI
---------
-
 # Welcome to the ICD2O Course Page!
 
 The information below is for guidance only.  Please see your teacher for more information.
