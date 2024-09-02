@@ -18,7 +18,6 @@ _**After teacher approval**:_
     * include a comment on what it is being used for at the location you are using the button/key
   * Variables (built in and custom)
   * Conditional statements (including `if`, `else if`, `else`, `&&`, `||`, `<`, `>`, etc.) must be used.
-  * Repetition structures (while, for, etc.) must be used.
   * Use _at least_ ```ellipse```, ```rect```, ```line``` as your shapes
 
 There might be a conversation with the teacher after the assignment is completed to capture your understanding of the criteria mentioned above.
@@ -40,6 +39,5 @@ The specific goal(s) for this include:
 | &#x1F4D8; I can use variables, constants, expressions, and assignment statements to store and manipulate numbers and text in a program. | To be co-created. |
 | &#x1F4D8; I can write programs that use and generate data involving various sources and formats (mouse and keyboard input, other input, etc.). | To be co-created. |
 | &#x1F4D8; I can write programs that include single and nested conditional statements (if statements). | To be co-created. |
-| &#x1F4D8; I can write programs that include sequential, selection, and repeating events (repetition structures). | To be co-created. |
 | &#x1F4D8; I can interpret program errors and implement strategies to resolve them. | To be co-created. |
 | &#x1F4D8; I can write clear internal documentation and use coding standards to improve code readability (variable naming, header, comments, etc). | To be co-created. |
